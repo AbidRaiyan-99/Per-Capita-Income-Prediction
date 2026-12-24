@@ -63,12 +63,11 @@ Canada-Per-Capita-Income-Prediction/
 ├── dataset/
 │   └── canada_per_capita.csv
 │
-├── Canada_Per_Capita_Income_Prediction.ipynb
+├── Per-Capita-Income-Prediction.ipynb
 │
 └── README.md
 ```
 
-*Note: Adjust the dataset and notebook filenames according to the files included in the repository.*
 
 ## Key Learning Outcomes
 
