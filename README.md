@@ -1,4 +1,4 @@
-# Canada Per Capita Income Prediction using Linear Regression
+# Per Capita Income Prediction using Linear Regression
 
 ## Project Overview
 
