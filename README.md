@@ -81,6 +81,4 @@ Canada-Per-Capita-Income-Prediction/
 
 Machine Learning | Regression | Supervised Learning
 
----
 
-**Developed as part of the Data Science & Machine Learning coursework.**
