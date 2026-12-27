@@ -58,7 +58,7 @@ Where:
 ## Repository Structure
 
 ```text
-Canada-Per-Capita-Income-Prediction/
+Per-Capita-Income-Prediction/
 │
 ├── dataset/
 │   └── canada_per_capita.csv
